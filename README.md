@@ -87,6 +87,7 @@
 - [PeopleInSpace](https://github.com/joreilly/PeopleInSpace) - Minimal Kotlin Multiplatform project with SwiftUI, Jetpack Compose, Compose for Desktop, Compose for Web, and Kotlin/JS + React clients along with Ktor backend
 - [JetComposer](https://github.com/prafullmishra/JetComposer) - Collection of UIs and Animations built with Jetpack Compose for Android
 - [Fana Cumik](https://github.com/MasFana/FanaCumik-App) - Minimalist Kotlin Multiplatform manga and webtoon reader for Android, Desktop, and Web (Wasm)
+- [AndCode](https://github.com/yuga-hashimoto/and-code) - Open-source native Android client built with Jetpack Compose for running AI coding agents (OpenCode, Claude Code, Codex, and Antigravity) on-device or remotely over SSH/HTTP with an embedded terminal, Git diff viewer, and MCP support
 
 
 
