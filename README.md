@@ -87,6 +87,7 @@
 - [PeopleInSpace](https://github.com/joreilly/PeopleInSpace) - Minimal Kotlin Multiplatform project with SwiftUI, Jetpack Compose, Compose for Desktop, Compose for Web, and Kotlin/JS + React clients along with Ktor backend
 - [JetComposer](https://github.com/prafullmishra/JetComposer) - Collection of UIs and Animations built with Jetpack Compose for Android
 - [Fana Cumik](https://github.com/MasFana/FanaCumik-App) - Minimalist Kotlin Multiplatform manga and webtoon reader for Android, Desktop, and Web (Wasm)
+- [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island) - Dynamic Island style live activity pill for Android with music, charging, calls and timers, built with Jetpack Compose
 
 
 
