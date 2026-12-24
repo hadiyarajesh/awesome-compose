@@ -87,7 +87,7 @@
 - [PeopleInSpace](https://github.com/joreilly/PeopleInSpace) - Minimal Kotlin Multiplatform project with SwiftUI, Jetpack Compose, Compose for Desktop, Compose for Web, and Kotlin/JS + React clients along with Ktor backend
 - [JetComposer](https://github.com/prafullmishra/JetComposer) - Collection of UIs and Animations built with Jetpack Compose for Android
 - [Fana Cumik](https://github.com/MasFana/FanaCumik-App) - Minimalist Kotlin Multiplatform manga and webtoon reader for Android, Desktop, and Web (Wasm)
-- [Tentako](https://github.com/ProfessorEngineergit/tentako) - GitHub client for Android with inbox, code review, Actions and home screen widgets
+- [Tentako](https://github.com/ProfessorEngineergit/tentako) - A beautiful GitHub app for Android with your own tabs, widgets and themes
 
 
 
