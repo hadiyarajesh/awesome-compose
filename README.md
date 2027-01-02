@@ -88,6 +88,7 @@
 - [JetComposer](https://github.com/prafullmishra/JetComposer) - Collection of UIs and Animations built with Jetpack Compose for Android
 - [Fana Cumik](https://github.com/MasFana/FanaCumik-App) - Minimalist Kotlin Multiplatform manga and webtoon reader for Android, Desktop, and Web (Wasm)
 - [Podstem](https://github.com/Harshit-sehgal/Podstem) - AirPods settings and features on Android without an iPhone, like noise control, battery, head gestures and Live Listen. What works depends on the phone and Android version. A beta fork of LibrePods
+- [AndroidMocks](https://github.com/smresponsibilities/AndroidMocks) - A Compose editor that places local screenshots on 3D device models with Filament and exports the scene as a PNG. Build from source.
 
 
 
